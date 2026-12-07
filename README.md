@@ -2,6 +2,10 @@
 
 # Laravel Go Salesforce
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-salesforce?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-salesforce/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-salesforce/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-salesforce/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-salesforce?style=flat-square)](LICENSE.md)
+
 [Salesforce REST API](https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/) client for [Laravel for Go](https://go.laravel.com): SOQL queries, SOSL search and sObject CRUD. It signs in with the OAuth username-password flow, caches the session (token + instance URL) for two hours, and signs in again once when the API answers 401.
 
 Go port of [jeffersongoncalves/laravel-salesforce](https://github.com/jeffersongoncalves/laravel-salesforce).
